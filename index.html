@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego López León | Backend & Integration Engineer</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">DL.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <h1 class="animate-fade-up">Diego López León</h1>
+            <h2 class="animate-fade-up delay-1">Backend & Integration Engineer <br> <span
+                    class="highlight">Automatización y Arquitectura en la nube</span></h2>
+            <p class="hero-subtitle animate-fade-up delay-2">Especialista en integraciones ERP–Salesforce sobre AWS,
+                automatización de procesos con Python y diseño de pipelines de datos robustos.</p>
+
+            <div class="tags animate-fade-up delay-3">
+                <span class="tag">Python</span>
+                <span class="tag">AWS Lambda</span>
+                <span class="tag">Salesforce Bulk API</span>
+                <span class="tag">SQL Server / PostgreSQL</span>
+            </div>
+
+            <p class="hero-pitch animate-fade-up delay-4">
+                Diseño e implemento integraciones entre sistemas críticos (ERP, CRM, bases de datos) usando AWS, Python
+                y Salesforce. Me enfoco en soluciones escalables, bien documentadas y pensadas para el largo plazo,
+                combinando detalle técnico con visión de negocio.
+            </p>
+
+            <div class="hero-cta animate-fade-up delay-5">
+                <a href="#contact" class="btn btn-primary">Contáctame</a>
+                <a href="#projects" class="btn btn-secondary">Ver Proyectos</a>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </header>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">Sobre mí</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Soy ingeniero orientado a backend, datos e integración de sistemas.</p>
+                    <p>He trabajado construyendo conectores entre ERPs basados en SQL Server (múltiples
+                        compañías/esquemas), Salesforce (incluyendo Bulk API 2.0, External IDs y modelos Retail/Offline)
+                        y servicios de AWS (Lambda, S3, Step Functions, Secrets Manager, etc.).</p>
+                    <p>Además, desarrollo automatizaciones con Python (scraping, RPA ligera, OCR, procesamiento de
+                        CSV/Excel) y diseño vistas SQL optimizadas para alimentar integraciones críticas. Me interesa
+                        evolucionar hacia roles de arquitectura de software y, a futuro, liderazgo técnico (CTO), con
+                        foco en transformación digital y datos.</p>
+
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bogotá, Colombia</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-language"></i>
+                            <span>Español (Nativo), Inglés (Técnico)</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Optional: Add a profile image placeholder or a graphic here -->
+                <div class="about-visual">
+                    <div class="code-block">
+                        <pre><code>
+class DiegoLopez:
+    def __init__(self):
+        self.role = "Backend Engineer"
+        self.focus = ["Integration", "Automation", "Cloud"]
+        self.location = "Bogotá, CO"
+    
+    def solve_problem(self, context):
+        return Architecture(context).optimize()
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stack" class="section stack">
+        <div class="container">
+            <h2 class="section-title">Stack y Habilidades</h2>
+            <div class="stack-grid">
+                <div class="stack-card">
+                    <div class="stack-icon"><i class="fab fa-python"></i></div>
+                    <h3>Lenguajes y Backend</h3>
+                    <ul>
+                        <li>Python (Automatización, ETL, Scrapers)</li>
+                        <li>FastAPI (REST APIs, Pydantic)</li>
+                        <li>Arquitectura Modular & Layers</li>
+                    </ul>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon"><i class="fab fa-aws"></i></div>
+                    <h3>Cloud y DevOps</h3>
+                    <ul>
+                        <li>AWS Lambda, S3, Step Functions</li>
+                        <li>Secrets Manager</li>
+                        <li>Entornos DEV/PROD & CI/CD</li>
+                    </ul>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon"><i class="fab fa-salesforce"></i></div>
+                    <h3>Integraciones y CRM</h3>
+                    <ul>
+                        <li>Salesforce Bulk API 2.0</li>
+                        <li>External IDs & Upserts</li>
+                        <li>Modelo Retail / Offline</li>
+                    </ul>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon"><i class="fas fa-database"></i></div>
+                    <h3>Bases de Datos</h3>
+                    <ul>
+                        <li>SQL Server (Vistas complejas, Optimizaciones)</li>
+                        <li>PostgreSQL (Orquestación)</li>
+                        <li>Manejo de grandes volúmenes (150k+)</li>
+                    </ul>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon"><i class="fas fa-robot"></i></div>
+                    <h3>Automatización</h3>
+                    <ul>
+                        <li>Selenium + BeautifulSoup</li>
+                        <li>Newspaper3k</li>
+                        <li>Procesamiento CSV/Excel</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Proyectos Clave</h2>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Integración ERP multi-compañía ↔ Salesforce sobre AWS</h3>
+                    <p class="project-context"><strong>Contexto:</strong> Holding con varias empresas migrando a
+                        Salesforce Retail.</p>
+                    <p class="project-problem"><strong>Problema:</strong> Conectar múltiples ERPs a Salesforce, usando
+                        IDs externos y soportando cargas masivas.</p>
+                    <div class="project-role">
+                        <strong>Mi Rol:</strong>
+                        <ul>
+                            <li>Diseño de vistas SQL por compañía.</li>
+                            <li>Desarrollo de Lambdas en Python (Orquestador + Conector).</li>
+                            <li>Manejo de External IDs y relaciones padre-hija.</li>
+                        </ul>
+                    </div>
+                    <p class="project-solution"><strong>Solución:</strong> Arquitectura Lambda + S3 + Bulk API 2.0 con
+                        troceo de archivos.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>AWS Lambda</span><span>S3</span><span>Salesforce Bulk
+                            API</span><span>SQL Server</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Pipelines de noticias con Python, Selenium y Newspaper3k</h3>
+                    <p class="project-context"><strong>Contexto:</strong> Empresa de monitoreo de medios.</p>
+                    <p class="project-problem"><strong>Problema:</strong> Extraer contenidos de múltiples sitios,
+                        algunos con carga dinámica.</p>
+                    <div class="project-role">
+                        <strong>Mi Rol:</strong>
+                        <ul>
+                            <li>Scripts híbridos Newspaper3k + Selenium.</li>
+                            <li>Postprocesos con selectores personalizados.</li>
+                        </ul>
+                    </div>
+                    <p class="project-solution"><strong>Solución:</strong> Flujo unificado con fallback y manejo de
+                        errores robusto.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Selenium</span><span>Newspaper3k</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Herramientas internas y automatización</h3>
+                    <p class="project-desc">Colección de utilidades para optimizar procesos diarios.</p>
+                    <ul>
+                        <li>Plantillas Excel + Python para simulaciones.</li>
+                        <li>Scripts de limpieza y validación de CSV.</li>
+                        <li>Conversión de datos y reportes automáticos.</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span><span>Pandas</span><span>Excel</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Diseño de documentación técnica para integraciones</h3>
+                    <p class="project-context"><strong>Contexto:</strong> Proyecto de migración CRM y transformación
+                        digital.</p>
+                    <div class="project-role">
+                        <strong>Mi Rol:</strong>
+                        <ul>
+                            <li>Definición de arquitectura y flujos.</li>
+                            <li>Documentación técnica de Lambdas (entradas/salidas).</li>
+                        </ul>
+                    </div>
+                    <p class="project-value"><strong>Valor:</strong> Facilitar el entendimiento del sistema y sentar
+                        bases para arquitectura futura.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="architecture" class="section architecture">
+        <div class="container">
+            <h2 class="section-title">Arquitecturas e Integraciones</h2>
+            <div class="arch-diagram">
+                <div class="diagram-box">ERP (SQL Server)</div>
+                <div class="arrow">→</div>
+                <div class="diagram-box">Lambda DB</div>
+                <div class="arrow">→</div>
+                <div class="diagram-box">S3 (CSV)</div>
+                <div class="arrow">→</div>
+                <div class="diagram-box">Lambda Bulk</div>
+                <div class="arrow">→</div>
+                <div class="diagram-box">Salesforce</div>
+            </div>
+            <p class="arch-caption">Ejemplo de flujo de integración masiva</p>
+
+            <div class="doc-preview">
+                <h3>Ejemplo de Contrato (JSON)</h3>
+                <pre><code>
+{
+  "source": "ERP_Company_A",
+  "target": "Salesforce_Retail",
+  "object": "Product2",
+  "operation": "upsert",
+  "externalId": "ERP_ID__c"
+}
+                </code></pre>
+            </div>
+        </div>
+    </section>
+
+    <section id="roadmap" class="section roadmap">
+        <div class="container">
+            <h2 class="section-title">Formación y Hoja de Ruta</h2>
+            <div class="roadmap-grid">
+                <div class="roadmap-item">
+                    <h3>Formación Actual</h3>
+                    <ul>
+                        <li>Python Backend (FastAPI)</li>
+                        <li>AWS Serverless (Lambda, Step Functions)</li>
+                        <li>Salesforce Integrations</li>
+                    </ul>
+                </div>
+                <div class="roadmap-item">
+                    <h3>Corto Plazo (6-12 meses)</h3>
+                    <ul>
+                        <li>Patrones de diseño y Arquitectura de Software</li>
+                        <li>AWS Cloud Practitioner / Developer Associate</li>
+                        <li>Diseño de APIs y Microservicios</li>
+                    </ul>
+                </div>
+                <div class="roadmap-item">
+                    <h3>Mediano Plazo (1-3 años)</h3>
+                    <ul>
+                        <li>AWS Solutions Architect</li>
+                        <li>Liderazgo técnico de equipos</li>
+                        <li>Arquitecturas completas en producción</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="methodology" class="section methodology">
+        <div class="container">
+            <h2 class="section-title">Cómo Trabajo</h2>
+            <div class="method-cards">
+                <div class="method-card">
+                    <h3>Enfoque</h3>
+                    <p>"Detalles técnicos + claridad para negocio"</p>
+                </div>
+                <div class="method-card">
+                    <h3>Proceso</h3>
+                    <p>Entender el negocio → Diseñar solución → Iterar (Probar, Medir, Corregir).</p>
+                </div>
+                <div class="method-card">
+                    <h3>Calidad</h3>
+                    <p>Priorizo trazabilidad, logs claros y manejo explícito de errores.</p>
+                </div>
+                <div class="method-card">
+                    <h3>Comunicación</h3>
+                    <p>Lenguaje sencillo para no técnicos. Documentación clara y guías de uso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p>¿Listo para optimizar tus integraciones y procesos?</p>
+            <div class="social-links">
+                <a href="mailto:tuemail@ejemplo.com" class="social-btn"><i class="fas fa-envelope"></i> Email</a>
+                <a href="https://www.linkedin.com/in/diego-lopez-leon-966088221" target="_blank" class="social-btn"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="#" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+            <p class="copyright">&copy; 2024 Diego López León. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('toggle');
+        });
+    </script>
+</body>
+
+</html>
